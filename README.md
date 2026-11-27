@@ -12,7 +12,7 @@
 >
 > <p style="text-align: right;">—— To Haiu</p>
 
-> **学测必**~~胜~~，~~元~~**旦快乐**，**高**~~考~~**加油！**
+> **学测必**~~胜~~，~~元~~**旦快乐**，**高**~~二~~**加油！**
 >
 > <p style="text-align: right;">—— <a href="https://github.com/AyariaPrescott/">AyariaPrescott</a>（前两句）、<a href="https://github.com/scetayh/">scetayh</a>（后一句）</p>
 
