@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 void scan_info(int *num, int *course, int *score) {
-    scanf("%d %d %d", &num, &course, &score);
+    scanf("%d %d %d", num, course, score);
 }
 
 int main() {
