@@ -36,7 +36,7 @@ int main() {
 
         if (
             board[coords[0]][coords[1]] != -2 &&
-            board[coords[2]][coords[3]] != -2 &&
+            board[coords[2]][coords[3]] != -2 &&    // !
             board[coords[0]][coords[1]] == board[coords[2]][coords[3]]
         ) {
             matched++;
